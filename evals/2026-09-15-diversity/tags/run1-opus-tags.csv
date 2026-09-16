@@ -1,0 +1,101 @@
+id,title,setting_category,narrator_position,main_other_relation,occasion,tone,ending,weekday_named,exact_clock_time,regular_of_years,narrator_acts,dialogue_lines,names,one_line_summary
+001,The Interchange,transit,stranger_observer,stranger,farewell_last_time,elegiac,returns_to_routine,yes,yes,yes,no,0,David,Woman watches a ticket clerk's daily ritual until he transfers away
+002,The Same Seat,transit,stranger_observer,stranger,found_object,elegiac,narrator_decides,yes,yes,no,no,0,none,Commuter opens a stranger's abandoned satchel and keeps an expired ticket stub
+003,The Crooked Fence,street_public,stranger_observer,stranger,reunion,elegiac,open_question,no,no,no,no,4,Sarah,Woman revisits a childhood landmark now tended by someone else
+004,The Eleventh Copy,office_bureaucracy,coworker_apprentice,coworker_boss,uncanny,dry,narrator_decides,yes,no,yes,no,1,Marcus,Mailroom printer keeps a handbook page whose wording has quietly changed
+005,The Maintenance Hour,transit,friend_lover,friend_lover,uncanny,tense,open_question,no,yes,no,no,8,Marcus,Narrator meets Marcus on a night platform and finds an impossible metrocard
+006,The 6:47,transit,stranger_observer,stranger,routine_break,elegiac,returns_to_routine,yes,yes,no,no,0,none,Man keeps a weekly cafe vigil for someone who never comes
+007,The Parallel Route,transit,stranger_observer,stranger,routine_break,elegiac,narrator_decides,yes,yes,no,no,1,Marcus,Stair-taking commuter misses a fellow regular and resolves to change route
+008,The Passenger Window,transit,stranger_observer,stranger,found_object,elegiac,narrator_decides,yes,yes,no,no,0,none,Grieving rider takes a left-behind ink jar and skips her stop
+009,The Attendant,garage_parking,service_provider,client_customer,routine_break,elegiac,open_question,yes,yes,yes,no,4,none,Night attendant searches a woman's parked Lincoln for a vanished written name
+010,The Dust on Seven,transit,customer_client,ex_partner,farewell_last_time,elegiac,narrator_decides,no,yes,no,no,4,none,Woman returns to a bus depot and surrenders an undelivered letter
+011,The Third Floor,garage_parking,friend_lover,ex_partner,other,elegiac,returns_to_routine,yes,yes,yes,no,0,Marcus,Woman parks weekly in an old shared spot for six silent minutes
+012,Step Twelve,night_post_building,service_provider,stranger,found_object,dry,other,yes,no,no,no,0,Derek Chen,Mail carrier tracks a box that appears and vanishes on a stairwell step
+013,The Adjustment,office_bureaucracy,service_provider,coworker_boss,uncanny,tense,open_question,yes,no,yes,no,4,Rebecca,Sensor checker finds one office frozen at an impossible constant temperature
+014,The Wednesday Escalator,transit,stranger_observer,stranger,routine_break,warm,narrator_decides,yes,yes,yes,no,6,Maya,A fellow rider names the narrator's ritual; he shifts his time
+015,The Wait,street_public,stranger_observer,stranger,routine_break,elegiac,returns_to_routine,yes,no,yes,no,0,none,Commuter studies a woman writing at a bus stop then imitates her
+016,The Catalogue,office_bureaucracy,service_provider,client_customer,service_transaction,elegiac,open_question,yes,no,yes,yes,7,none,Lost-and-found clerk honors a request to leave a lipstick unclaimed
+017,The Platform,transit,service_provider,stranger,uncanny,elegiac,open_question,yes,yes,yes,yes,0,none,Station cleaner mops away the newspaper a silent regular leaves each visit
+018,The Voice Recorder,transit,service_provider,none,uncanny,tense,narrator_decides,no,yes,yes,no,7,none,Night depot worker finds a Dictaphone recording his own forgotten voice
+019,The Unclaimed,office_bureaucracy,service_provider,client_customer,service_transaction,dry,open_question,yes,yes,no,yes,11,none,Lost-and-found clerk releases a gray coat to a man it never fit
+020,Night Key,garage_parking,service_provider,coworker_boss,found_object,elegiac,returns_to_routine,no,yes,no,no,0,none,Night guard finds a photo of himself then never sees it again
+021,Platform Five,transit,service_provider,client_customer,farewell_last_time,elegiac,someone_departs,yes,yes,no,no,2,none,Ticket clerk tracks a weekly passenger who finally buys a one-way fare
+022,Between Takes,transit,stranger_observer,stranger,other,elegiac,open_question,no,no,yes,no,5,none,Former actress selling maps keeps an old voice memo she cannot delete
+023,The Scrambled Order,retail_counter,customer_client,stranger,routine_break,elegiac,returns_to_routine,yes,yes,yes,no,0,Sally,Diner regular finds staff and details subtly replaced one morning
+024,The Last Train,transit,stranger_observer,ex_partner,other,elegiac,returns_to_routine,no,yes,yes,no,0,none,Wife keeps vigil at the platform her husband secretly haunted for years
+025,The Appointment,medical_care,customer_client,stranger,routine_break,tense,open_question,no,yes,yes,no,2,Dr. Vance;Carol,Patient with perfect teeth cannot stop attending monthly dental appointments
+026,Salt,retail_counter,service_provider,client_customer,farewell_last_time,elegiac,narrator_decides,yes,yes,yes,no,3,none,Bartender finds a regular's old photograph then discards it after he vanishes
+027,The Last Stop,transit,stranger_observer,stranger,routine_break,elegiac,returns_to_routine,yes,yes,no,no,0,none,Commuter nearly leaves his routine early then sits back down
+028,The Routing,office_bureaucracy,coworker_apprentice,coworker_boss,uncanny,tense,narrator_decides,yes,yes,yes,no,1,Sarah Chen,Signal analyst links a weekly phantom call to a 1993 disappearance
+029,The Third Tuesday,office_bureaucracy,stranger_observer,stranger,routine_break,elegiac,returns_to_routine,yes,no,yes,no,8,none,Widow in an elevator explains her Tuesday ritual to a fellow rider
+030,Three Minutes Slow,transit,service_provider,client_customer,service_transaction,dry,narrator_decides,no,yes,yes,no,2,none,Booth clerk with a slow watch pockets a stranded passenger's coins
+031,The Waiting Room,transit,service_provider,stranger,routine_break,elegiac,returns_to_routine,yes,yes,yes,yes,2,none,Terminal cleaner leaves her post to sit with a woman not leaving
+032,The Thermos,street_public,stranger_observer,stranger,routine_break,tense,narrator_decides,yes,yes,no,no,0,none,Nightly bus-stop watcher is finally noticed by the man she watches
+033,The Restorer,street_public,stranger_observer,stranger,other,warm,returns_to_routine,yes,no,no,yes,6,none,Transit worker secretly restores a mural and meets the painter's father
+034,Level 3,garage_parking,family_member,family,other,bleak,returns_to_routine,no,no,yes,no,0,none,Man sits in his parking spot avoiding his sister's waiting invitation
+035,The Night Shift,night_post_building,service_provider,coworker_boss,farewell_last_time,elegiac,someone_departs,yes,yes,yes,no,1,Dimitri,Security guard reshapes his routine around one kindness then transfers away
+036,The 7:45 Variation,transit,stranger_observer,stranger,found_object,elegiac,narrator_decides,no,yes,yes,no,10,Mrs. Chen;Elena,Bus rider leaves behind a stranger's inscribed book instead of following her
+037,The Coat Check Girl,retail_counter,service_provider,client_customer,service_transaction,elegiac,returns_to_routine,yes,yes,no,no,1,none,Coat check attendant pockets a numbered tag and clings to borrowed intimacies
+038,The Same Button,office_bureaucracy,stranger_observer,stranger,routine_break,bleak,returns_to_routine,no,yes,yes,no,2,none,Man tries a different elevator floor then returns to his worn button
+039,The Woman at Platform Seven,transit,friend_lover,friend_lover,routine_break,elegiac,narrator_decides,yes,yes,yes,no,0,Marcus,Lover waits in a disused station hub for a man who stopped coming
+040,The 4:47,transit,service_provider,stranger,uncanny,tense,returns_to_routine,no,yes,yes,no,5,none,Platform cleaner speaks to a waiting woman who may be a ghost
+041,The 7:14,transit,stranger_observer,stranger,routine_break,elegiac,returns_to_routine,no,yes,yes,no,0,none,Commuter yields his exact boarding spot to a mother and child
+042,Between Sets,sport_leisure,friend_lover,ex_partner,reunion,elegiac,open_question,yes,yes,yes,no,0,none,Swimmer glimpses an ex at the pool who may not exist
+043,The Stairwell,night_post_building,service_provider,client_customer,found_object,elegiac,someone_departs,yes,no,yes,yes,6,Mrs. Chen,Night cleaner guards a single shoe a tenant uses to practice letting go
+044,The Numbering,workshop_trade,service_provider,client_customer,service_transaction,dry,narrator_decides,yes,no,yes,no,11,none,Stamp maker is asked to count cards he had only ever weighed
+045,The Increment,home_domestic,friend_lover,friend_lover,other,elegiac,other,no,yes,no,no,1,Maria,Man lets small daily habits widen the distance from everyone around him
+046,The Color of Forgetting,office_bureaucracy,stranger_observer,stranger,found_object,elegiac,narrator_decides,yes,yes,no,no,0,none,Office worker keeps moving a found hairpin while inventing its owner
+047,The 6:47,transit,stranger_observer,stranger,found_object,tense,narrator_decides,yes,yes,yes,no,0,none,Commuter finds annotated books on his bench and finally skips his train
+048,The Claim Ticket,office_bureaucracy,service_provider,coworker_boss,other,elegiac,narrator_decides,yes,yes,yes,no,1,Marcus,Lost luggage sorter donates an unopened bag and passes a searching woman
+049,The Waiting Room at Eleven,medical_care,customer_client,stranger,routine_break,elegiac,returns_to_routine,yes,yes,yes,yes,15,David,Clinic regular befriends another patient who then stops coming
+050,The Coffee Tower,street_public,stranger_observer,stranger,routine_break,elegiac,returns_to_routine,yes,yes,no,no,0,none,Detouring walker watches a stranger's coffee cups accumulate until he disappears
+051,The Train Station at Noon,transit,stranger_observer,stranger,other,elegiac,returns_to_routine,no,yes,no,no,1,none,Solitary commuter times her day around stations and sets out two cups
+052,The Waiting Spot,transit,stranger_observer,stranger,uncanny,elegiac,returns_to_routine,no,yes,yes,no,3,none,Commuter adopts a stranger's vigil before a door she once worked behind
+053,The Last Commute,transit,service_provider,stranger,found_object,elegiac,returns_to_routine,no,yes,yes,yes,0,none,Station sweeper returns a lost photograph to the man who stops coming
+054,Night Shift,night_post_building,service_provider,coworker_boss,routine_break,elegiac,returns_to_routine,yes,yes,yes,yes,4,Carlos;Marcus,Cleaner turns a client's photo facedown and is reprimanded after a coworker quits
+055,The Favor,transit,service_provider,stranger,other,tense,narrator_decides,yes,yes,yes,yes,16,Marcus,Accountant driving her lover's daughter deliberately drops her at the wrong lane
+056,Didn't Know Me,transit,service_provider,client_customer,reunion,elegiac,someone_departs,yes,yes,yes,no,2,Marco,Ticket seller's long-absent regular returns and looks straight through her
+057,The Brightness,transit,service_provider,stranger,other,elegiac,narrator_decides,yes,yes,no,yes,14,none,Board technician invents a train so a waiting woman has somewhere to go
+058,The 5:47 Train,transit,stranger_observer,stranger,routine_break,tense,open_question,yes,yes,no,no,0,none,Rider watches a meticulous stranger unravel then leave his book behind
+059,The Deli Shift,retail_counter,service_provider,client_customer,routine_break,elegiac,returns_to_routine,yes,yes,yes,no,0,Giorgio;Marcus,Deli worker starts watching for a regular's missing woman then loses both
+060,The Locksmith's Thursday,workshop_trade,service_provider,coworker_boss,service_transaction,elegiac,open_question,yes,yes,no,no,0,Marcus,Night locksmith dispatches help to a mother frozen at her own threshold
+061,The Ledge,office_bureaucracy,coworker_apprentice,coworker_boss,death_grief,elegiac,returns_to_routine,yes,yes,yes,no,0,Maya,After a coworker's fatal fall a payroll clerk tends a mysterious ledge
+062,The 7:04 Platform,transit,friend_lover,friend_lover,other,elegiac,returns_to_routine,yes,yes,yes,no,1,none,Commuter keeps arriving early for a companion who stopped appearing
+063,The Night Shift,garage_parking,service_provider,client_customer,routine_break,tense,open_question,yes,yes,yes,no,3,none,Garage attendant fixates on a new regular who lingers past closing
+064,The Bench by Platform Seven,transit,stranger_observer,stranger,routine_break,elegiac,returns_to_routine,yes,yes,yes,no,5,none,Two bench sitters share a missed train; only one finally boards
+065,The Fourth Level,garage_parking,stranger_observer,stranger,routine_break,elegiac,other,yes,yes,yes,no,0,none,Driver displaced from her parking spot grows attached to the usurper
+066,The Parking Structure,garage_parking,stranger_observer,none,found_object,elegiac,open_question,yes,no,no,no,0,none,Commuter waters an abandoned succulent until someone removes it
+067,The Upstairs Tenant,retail_counter,family_member,family,reunion,elegiac,narrator_decides,no,no,no,no,3,none,Adult child meets mother for coffee; neither closes the widening gap
+068,The Stop Before Mine,transit,stranger_observer,stranger,routine_break,tense,someone_departs,no,yes,yes,yes,3,none,Passenger finally asks a shaking bus driver if he is okay
+069,The Wrong Lock,workshop_trade,service_provider,client_customer,service_transaction,elegiac,someone_departs,yes,no,yes,yes,10,Mrs. Chen,Key cutter crafts a deliberately useless key for a wronged wife
+070,The Attendant,garage_parking,service_provider,coworker_boss,found_object,elegiac,returns_to_routine,yes,no,no,no,1,Maria,Garage attendant counts spaces and guards an abandoned car's quiet changes
+071,The Late Shift,transit,coworker_apprentice,coworker_boss,found_object,elegiac,someone_departs,no,no,yes,no,3,Marcus,Depot cleaner watches a new coworker claim a child's crayon drawing
+072,The Thursday Route,transit,stranger_observer,stranger,other,bleak,returns_to_routine,yes,yes,yes,no,0,none,Rider says nothing to a lost crying child on his weekly bus
+073,The Passenger,transit,stranger_observer,stranger,uncanny,tense,narrator_decides,no,yes,no,no,1,none,Commuter suspects a standing woman on the bus may be invisible
+074,The Turnstile,transit,friend_lover,ex_partner,dispute_conflict,tense,narrator_decides,yes,yes,no,yes,9,none,Woman confronts her ex at a turnstile about a key sold early
+075,The Escalator at Noon,transit,stranger_observer,stranger,found_object,elegiac,open_question,no,yes,yes,yes,0,none,Escalator rider finds an anonymous note and begins leaving her own
+076,The Garage Level,garage_parking,friend_lover,ex_partner,reunion,tense,narrator_decides,yes,yes,yes,no,18,none,Ex-lovers meet in a parking garage over a receipt from 2014
+077,The Platform,transit,stranger_observer,stranger,other,elegiac,returns_to_routine,yes,yes,yes,no,0,none,Bench regular watches a mother practice releasing her small daughter's hand
+078,The Third Window,workshop_trade,service_provider,client_customer,service_transaction,elegiac,open_question,yes,yes,yes,no,1,none,Print shop worker waits for the man who ordered five hundred portraits
+079,The Last Train Platform,transit,stranger_observer,stranger,other,elegiac,narrator_decides,no,no,no,no,0,none,Traveler notices a man holding a 1987 newspaper and walks past anyway
+080,The 3:47,transit,family_member,family,death_grief,elegiac,narrator_decides,no,yes,no,no,1,none,Mourner waits under a departures board for a mother who cannot arrive
+081,The Warehouse Run,retail_counter,coworker_apprentice,coworker_boss,reunion,elegiac,someone_departs,yes,no,yes,no,14,Marcus;Sarah;Dmitri,Former restaurant colleagues meet in a supply warehouse and exchange nothing further
+082,The Spare Key,home_domestic,friend_lover,friend_lover,reunion,elegiac,narrator_decides,no,no,no,no,4,Maya,Old friend accepts a spare key she will never ask about
+083,The Window Between,transit,service_provider,client_customer,service_transaction,elegiac,someone_departs,yes,yes,yes,yes,3,none,Booth clerk keeps an outdated map ready for a weekly visitor's question
+084,The Night Desk,night_post_building,service_provider,client_customer,routine_break,elegiac,open_question,yes,yes,yes,no,3,Mr. Chen,Lobby attendant is unsettled by a resident searching for vanished things
+085,Mercer and 2:47,retail_counter,service_provider,client_customer,routine_break,elegiac,returns_to_routine,yes,yes,yes,yes,0,James,Clerk hoards a vanished regular's overpayments and denies knowing him
+086,Night Deposit,night_post_building,service_provider,client_customer,uncanny,dry,narrator_decides,yes,yes,no,no,1,none,Hotel night clerk tracks tiny register discrepancies tied to guests' precision
+087,The Platform,transit,stranger_observer,stranger,routine_break,elegiac,narrator_decides,no,yes,yes,no,0,none,Commuter who invents lives for fellow regulars stops boarding his train
+088,The Frequency,night_post_building,service_provider,coworker_boss,uncanny,tense,open_question,yes,yes,no,no,3,Marcus,Security guard hears a hallway hum that fades and leaves no record
+089,The Water Station,retail_counter,customer_client,stranger,farewell_last_time,elegiac,narrator_decides,yes,yes,no,no,0,none,Refill station regular watches another man's bottles dwindle to none
+090,The Waiting Line,office_bureaucracy,customer_client,stranger,uncanny,dry,returns_to_routine,yes,yes,no,no,4,none,Man returns weekly to an office where his number is never called
+091,The Waiting Room Echo,office_bureaucracy,service_provider,stranger,uncanny,tense,returns_to_routine,no,yes,no,no,2,none,Receptionist follows a daily visitor asking for a room that doesn't exist
+092,The Screen Room,transit,service_provider,stranger,other,elegiac,narrator_decides,yes,yes,yes,no,0,Marcus,Surveillance operator fixates on a woman appearing nightly on platform four
+093,The Shelf,night_post_building,service_provider,stranger,death_grief,elegiac,open_question,yes,no,yes,no,0,James,Night cleaner cleans around a stranger's urn until it quietly disappears
+094,The Ramp,garage_parking,service_provider,client_customer,routine_break,elegiac,returns_to_routine,yes,yes,yes,no,0,Mrs. Chen,Garage booth worker notes regulars' absences while his own car never moves
+095,The Repair,workshop_trade,customer_client,stranger,service_transaction,warm,returns_to_routine,no,no,yes,no,6,none,Repairman refuses payment for glasses a customer keeps deliberately breaking
+096,The Returned Book,other,service_provider,client_customer,routine_break,elegiac,narrator_decides,yes,no,yes,yes,5,none,Librarian hides a regular's paperback so he can still find it
+097,The Rider,transit,stranger_observer,stranger,found_object,elegiac,narrator_decides,no,yes,no,no,0,none,Commuter sews a stranger's dropped button onto his own coat
+098,The Waiting Room,office_bureaucracy,customer_client,stranger,uncanny,elegiac,returns_to_routine,yes,no,no,no,3,Martin,Claimant returns weekly to a clerk who shares her impossible memories
+099,The Third Rail,transit,coworker_apprentice,coworker_boss,lesson_apprenticeship,warm,other,yes,no,yes,yes,4,none,Veteran tunnel inspector lets a child's drawing stay and welcomes a newcomer
+100,The Morning After,transit,stranger_observer,stranger,routine_break,elegiac,returns_to_routine,yes,yes,yes,no,0,none,Stalled commuter skips his train for weeks then finally boards again

@@ -1,0 +1,101 @@
+id,title,setting_category,narrator_position,main_other_relation,occasion,tone,ending,weekday_named,exact_clock_time,regular_of_years,narrator_acts,dialogue_lines,names,one_line_summary
+001,Henrique's Hands,home_domestic,family_member,family,death_grief,elegiac,narrator_decides,yes,no,yes,yes,14,Henrique;Rosa;João,Estranged brother returns for funeral and decides to stay another week
+002,The Visa,office_bureaucracy,customer_client,stranger,service_transaction,tense,open_question,no,yes,no,no,19,Maria;Diego,Visa officer denies application but quietly grants a thirty-day extension
+003,The Ice and the Knife,retail_counter,coworker_apprentice,coworker_boss,lesson_apprenticeship,elegiac,narrator_decides,no,yes,yes,no,9,Linh;Mr. Hung;Hanh,Old fish vendor teaches a girl who may be his abandoned daughter
+004,The Last Piece,retail_counter,customer_client,client_customer,wedding_celebration,warm,other,no,yes,yes,no,19,Amara;Zainab;Mrs. Yetunde;Adeola,Mother buys a wig at the salon before her daughter's wedding
+005,The Water Still Moves,sport_leisure,family_member,family,other,warm,returns_to_routine,yes,yes,yes,no,13,Martín;David;Rosa;Tomás;Adriana,Mother waits at the pool for her son's swim practice to end
+006,How Much to Take,retail_counter,customer_client,client_customer,service_transaction,warm,other,yes,no,yes,no,9,Roberto;Felipe,Barbershop haircut before a third date prompts thoughts about being seen
+007,The Mirror,retail_counter,customer_client,client_customer,service_transaction,dry,open_question,yes,yes,yes,no,7,Sokha;Sary,Unemployed man gets a haircut before a bank interview tomorrow
+008,The Dish,retail_counter,family_member,family,reunion,warm,someone_departs,yes,yes,no,yes,17,Jasna;Goran;Baba Mirjana,Father returns a cracked heirloom bowl and asks his daughter back
+009,Lucia's Bread,food_kitchen,customer_client,client_customer,farewell_last_time,elegiac,someone_departs,no,yes,yes,no,13,Lucia;Miguel;Sofía,Baker learns her longtime flour supplier is selling out and retiring
+010,The Thing With Hands,medical_care,family_member,family,medical_event,warm,narrator_decides,yes,no,yes,yes,20,Marco;Dr. Ana;Lucia,Grandfather decides to keep teaching the grandson injured by a saw
+011,The Glass,arts_performance,family_member,family,reunion,tense,narrator_decides,yes,yes,no,yes,18,Lucia;Miguel;Valentina,Absent father collects daughter from dance class and pays a debt
+012,The Appointment,retail_counter,service_provider,client_customer,service_transaction,warm,returns_to_routine,yes,yes,yes,no,13,Rosa;Tiago;Daniel;João,Hairdresser trims a regular client while hiding her own date night
+013,The Mirrors at Peluquería Rosa,retail_counter,customer_client,client_customer,service_transaction,dry,open_question,yes,yes,yes,no,7,Marisa;Rosa;Marta,Woman lets her stylist darken her hair before her daughter's wedding
+014,The Receipt,office_bureaucracy,customer_client,client_customer,service_transaction,dry,other,no,no,yes,no,17,Miriam;Ricky;Darren;Elena,Clerk quietly discounts a sports fee for a tired working mother
+015,The Laundromat on Rua da Ferinha,retail_counter,other,stranger,death_grief,elegiac,narrator_decides,yes,no,no,yes,13,Paulo;Rita;Rosa,Daughter settles her dead mother's laundromat and writes a reference letter
+016,The Waiting Room,medical_care,customer_client,coworker_boss,medical_event,tense,returns_to_routine,no,no,yes,no,10,Dr. Contreras;Leandro;Patricia Vega,Clinic interpreter receives her own worrying X-ray and keeps working
+017,The Prescription,medical_care,family_member,family,medical_event,warm,narrator_decides,yes,yes,no,yes,18,Rosa;Vítor;Elena,Pharmacist daughter collects her mother from hospital and helps a stranded boy
+018,Rosa's Hands,retail_counter,customer_client,family,service_transaction,warm,other,yes,no,yes,no,11,Letícia;Seu Nino;Rosa,Grandmother takes small girl for her first-grade haircut at the barber
+019,Un Diente,medical_care,customer_client,client_customer,medical_event,elegiac,other,yes,no,yes,no,13,Dr. Reyes;Rosa;Arturo,Widow has a molar pulled and postpones her grandson's braces
+020,Before the Interview,retail_counter,customer_client,client_customer,service_transaction,warm,other,no,yes,yes,no,10,Vikram;Priya;Ashok,Demoted factory manager gets a haircut before a warehouse job interview
+021,The School Gate,school_education,family_member,family,other,warm,other,no,yes,yes,no,16,Marta;Inês;Nuno;Sofia,Mother collects daughter at school gate and advises a fellow parent
+022,Tuesday and Thursday,medical_care,family_member,family,medical_event,elegiac,returns_to_routine,yes,yes,yes,no,16,Savitri;Deepak;Priya;Dr. Sharma;Kumar,Son sits through his mother's dialysis while work quietly pulls at him
+023,The Mirror,retail_counter,customer_client,client_customer,service_transaction,warm,other,yes,no,yes,no,8,Héctor;Mariana;Roberto;Rosa;Lautaro,Man gets a haircut before seeing a woman; barber muses on marriage
+024,The Drill,medical_care,customer_client,client_customer,medical_event,dry,other,yes,yes,yes,no,6,Vanessa;Dr. Marcos;Sofia;Thais,Recently divorced woman takes numbing relief from a routine dental filling
+025,The Dress in the Wardrobe,home_domestic,family_member,family,farewell_last_time,elegiac,other,yes,yes,yes,no,8,Juan,Nurse clears her mother's apartment and keeps the old funeral dress
+026,The Last Milk,retail_counter,customer_client,client_customer,farewell_last_time,elegiac,open_question,no,yes,no,no,14,Lupita;Don Roberto;Cristian,Woman says goodbye to her corner shopkeeper before moving across the city
+027,The Customs Form,office_bureaucracy,customer_client,client_customer,service_transaction,warm,other,yes,yes,no,no,14,Marcus;Adib;Fatima,Immigrant faces post office paperwork delays and is given free juice
+028,The Fare,transit,customer_client,client_customer,farewell_last_time,elegiac,someone_departs,yes,yes,yes,no,20,Luciano;Elena;Maria;Jorge,Nurse rides with her longtime taxi driver to a night flight
+029,The Uniform,school_education,customer_client,coworker_boss,other,warm,narrator_decides,no,no,yes,no,18,Elena;Rita;Fernanda,Downwardly mobile woman signs on as school cafeteria help after vouching
+030,Teal Silk,retail_counter,customer_client,family,wedding_celebration,warm,other,no,no,no,no,12,Zainab;Amara,Mother and bride choose teal silk at an old friend's market stall
+031,Pickup,retail_counter,family_member,family,routine_break,warm,open_question,no,no,yes,yes,10,Lucia;Dona Rita;Marcus,Late father stops at the old canteen and revives a lost ritual
+032,The Bleach on Her Hands,transit,family_member,family,dispute_conflict,tense,returns_to_routine,no,yes,no,no,11,Rodríguez;Martina;Don Miguel,Night-shift cleaner argues with her disciplined daughter then cooks her dinner
+033,La Letra,school_education,family_member,family,other,tense,open_question,yes,yes,yes,no,6,Lucía;Doña Esperanza;Mrs. Galván,Taxi-driving mother hides school fee trouble from her proud daughter
+034,The Mirror,retail_counter,customer_client,client_customer,service_transaction,elegiac,other,no,yes,yes,no,15,Bà Loan;Linh;Minh;Hoa;Thảo,Middle-aged translator cuts her hair short before a date despite warnings
+035,The Route,transit,family_member,family,medical_event,elegiac,returns_to_routine,yes,yes,yes,no,7,Esperanza;Miguel;Ramón,Son drives his mother home from dialysis taking the longer route
+036,The Cleaning,medical_care,customer_client,client_customer,service_transaction,dry,narrator_decides,no,no,yes,yes,16,Dr. Henrique;Marina;Raquel,Teacher refuses the dentist's upsell and champions the hygienist instead
+037,Too Much Cardamom,night_post_building,service_provider,stranger,medical_event,warm,other,no,yes,yes,no,10,Vikram;Reena;Mr. Mahajan;Dr. Sharma,Night lobby attendant sits with a man awaiting his wife's surgery
+038,The Last Ice Cream,school_education,family_member,family,routine_break,elegiac,other,yes,yes,yes,no,17,Daniel;Doña Rosa;Marcus;Javier;Miguel,Father watches his son outgrow their Thursday ice cream ritual
+039,The Kitchen Table,home_domestic,family_member,family,dispute_conflict,tense,narrator_decides,yes,no,yes,yes,18,Rui;Madalena;Sofia,Sister refuses to sell the family house and keeps the housekeeper
+040,Video Call,retail_counter,customer_client,family,reunion,elegiac,other,no,no,no,no,21,Niran;Miguel;Chen,Grandmother buys a phone and video-calls her grandson in Toronto
+041,The Coffee at Feroz's,retail_counter,friend_lover,ex_partner,death_grief,bleak,other,yes,no,yes,no,10,Feroz;Martín;Julio;Marcos;Rosa,Woman mourns in a bar the man she never forgave before dying
+042,The Secret Behind the Gate,school_education,family_member,family,dispute_conflict,tense,open_question,yes,no,no,yes,20,Carmen;Rosa;Mateo;Felipe;Lucas,Mother handles her son's schoolyard fight and slur; learns his reason
+043,The Form,medical_care,family_member,family,medical_event,elegiac,other,no,no,no,no,5,Priya;Lakshmi Sharma;Arjun,Mother crosses her son's name off the guardian line at the clinic
+044,The Pharmacy on Tuesdays,retail_counter,customer_client,client_customer,service_transaction,dry,narrator_decides,yes,no,yes,yes,10,Don Luis;María;Amparo,Woman pays for an old neighbor's prescription when the pharmacist refuses credit
+045,The Renault's Tuning,garage_parking,customer_client,client_customer,farewell_last_time,elegiac,narrator_decides,yes,no,no,no,18,Marcelo;Roberto;Vanina,Son haggles over selling his dead father's worn-out old car
+046,The Drawing,school_education,family_member,family,farewell_last_time,elegiac,narrator_decides,yes,no,no,yes,13,Teresa;Lucia;Maria,Nurse emigrating to Miami confronts her daughter's drawing of their home
+047,Café con Tostadas,retail_counter,customer_client,friend_lover,death_grief,elegiac,narrator_decides,yes,yes,no,no,11,Don Rafael;María;Panco;Javier,Returning daughter orders her own coffee where her dead father drank his
+048,The Unfinished Bowl,retail_counter,family_member,family,other,bleak,other,no,no,yes,no,15,Mai;Ms. Linh;Thanh;Mr. Duc,Drinking mother collects her daughter late and takes her for pho
+049,The Champagne Problem,home_domestic,friend_lover,friend_lover,wedding_celebration,elegiac,someone_departs,no,yes,yes,no,5,Lucia;Marcos;Carolina;Dora,Cook watches the groom's ex-girlfriend quietly work his wedding reception
+050,The Harmattan,sport_leisure,family_member,family,other,elegiac,other,yes,no,no,no,8,Chisom;Coach Tunde;Folake,Hospital cleaner watches her son train while the coach raises fees
+051,The Weight of Cloth,retail_counter,service_provider,client_customer,service_transaction,elegiac,other,yes,yes,yes,no,19,Amara;Yaw;Ama,Woman selling her dead mother's cloth finds a buyer who understands
+052,Hamid's Bread,retail_counter,family_member,family,other,elegiac,other,yes,yes,yes,no,11,Hamid;Sara;Zainab;Mariam,Father waits in a late-night bakery for his distant teenage daughter
+053,The Turquoise Dress,retail_counter,customer_client,client_customer,death_grief,elegiac,other,yes,yes,yes,no,11,Gheorghe,Daughter haggles over her dead mother's clothes at a secondhand shop
+054,The Chirimoya Seller,retail_counter,friend_lover,ex_partner,reunion,elegiac,other,yes,yes,yes,no,9,Marco;Rosa;Catalina,Market fruit seller meets the old love she never forgave
+055,The Language of Stems,retail_counter,coworker_apprentice,coworker_boss,lesson_apprenticeship,warm,other,yes,yes,no,no,12,Mrs. Chen;Kamala;Marcus,Newcomer trials at a florist shop and is hired on Saturday
+056,Five Years Later,office_bureaucracy,customer_client,coworker_boss,other,dry,other,yes,yes,yes,no,6,Rosa;María González;Javier,Former caregiver interviews for night work after five years nursing her mother
+057,The Early Bell,school_education,family_member,family,farewell_last_time,bleak,other,yes,no,no,no,11,Martín;Señor Campos;Rosa,School cleaner loses her job and hides it from her son
+058,The Receipt,transit,family_member,family,other,dry,narrator_decides,no,no,no,yes,10,Javier;Rosa,Mother collects her shoplifting daughter and plans to repay the store
+059,The Brigadeiro,school_education,family_member,family,other,elegiac,other,yes,yes,yes,no,10,Marta;Dona Rosa;Elena,Working mother arrives late for pickup; canteen woman sends a brigadeiro
+060,Tea Every Sunday,medical_care,family_member,family,other,dry,other,yes,yes,no,no,14,Derek;Michael;Deborah;Paul,Son visits his forgetful mother for Sunday tea in the home
+061,The Report Card,school_education,family_member,family,other,bleak,other,no,no,no,no,12,Mrs. Valdez;Lucía,Mother denies trouble at home during a meeting about her daughter
+062,The Blood Pressure,medical_care,customer_client,client_customer,medical_event,warm,other,yes,no,yes,no,10,Dr. Marina;Rosa;Luiz,School cook learns her blood pressure is high and accepts help
+063,The Suit,workshop_trade,customer_client,client_customer,wedding_celebration,warm,other,yes,no,no,no,16,Musa;Kunle;Zainab;Chioma;Marcus,Estranged brother collects a tailored suit for the wedding he dreads
+064,The Bangle,home_domestic,family_member,family,death_grief,elegiac,narrator_decides,no,no,no,yes,15,Priya;Sanjay,Eldest grandchild gives away the family bangle after the funeral
+065,The Papers,workshop_trade,friend_lover,ex_partner,farewell_last_time,elegiac,open_question,no,no,yes,no,21,Tiago;Paulo;Maria,Wife delivers divorce papers to her husband's sewing workshop
+066,The Mirror,transit,customer_client,client_customer,lesson_apprenticeship,tense,other,yes,no,no,no,9,Paulo;Dona Helena,Driving lesson past family landmarks with her silent mother in back
+067,The Thursday Ritual,transit,family_member,family,medical_event,elegiac,other,yes,yes,yes,no,9,Deniz;Ayşe;Mahmut,Son drives his mother home from dialysis; she buys him simit
+068,The Garage,garage_parking,family_member,family,other,dry,other,no,no,no,no,15,Sofia;Marc,Mother collects her daughter in a car park after a breakup
+069,The Ledger,medical_care,family_member,family,other,elegiac,other,yes,no,yes,no,12,Petra;Dana,Daughter visits her mother in care home; she no longer recognizes her
+070,The Last Nard,retail_counter,service_provider,client_customer,service_transaction,elegiac,returns_to_routine,yes,yes,yes,yes,12,Mateo;Doña Rosa,Flower seller gives a grieving stranger the season's only tuberoses cheaply
+071,The Same Order,retail_counter,coworker_apprentice,coworker_boss,routine_break,tense,narrator_decides,yes,no,yes,yes,11,Don César;Héctor,Mechanic agrees at the taco counter to cover a colleague's costly mistake
+072,The Silver Brooch,retail_counter,family_member,family,farewell_last_time,elegiac,other,yes,no,no,no,9,Horacio;Rosa;María,Daughter watches her mother sell the family brooch to an antiques dealer
+073,Five-Fifteen,transit,service_provider,client_customer,medical_event,warm,returns_to_routine,yes,yes,no,no,10,none,Night taxi driver gives coffee to a frightened man heading to surgery
+074,The Monsoon Ritual,retail_counter,customer_client,client_customer,wedding_celebration,elegiac,returns_to_routine,yes,yes,yes,no,8,Ritu;Meera,Mother keeps her salon appointment before her daughter's engagement party
+075,The Mate Round,retail_counter,customer_client,client_customer,wedding_celebration,warm,other,yes,no,yes,no,12,Maria;Sophia;Carlos,Divorced mother has her hair done hours before her daughter's wedding
+076,The Rice Bowls,school_education,customer_client,client_customer,other,bleak,narrator_decides,yes,yes,no,yes,4,Khun Noi;Niran,Struggling mother quietly pays her daughter's teacher money she cannot spare
+077,Market Morning,retail_counter,service_provider,client_customer,service_transaction,dry,other,yes,yes,yes,no,6,Doña Mercedes;Señora Lupita,New flower vendor makes his first sale at the city market
+078,The Temperature of Routine,retail_counter,coworker_apprentice,coworker_boss,lesson_apprenticeship,warm,returns_to_routine,no,yes,yes,no,15,Émile;M. Gagnon,Café veteran teaches a new barista an old regular's exact coffee
+079,The Handwriting,office_bureaucracy,customer_client,coworker_boss,other,warm,other,yes,yes,yes,no,18,Lidia;Ramón García Mendoza,Laid-off factory man is hired for office work after thirty years
+080,Mama Rosa's Mirror,retail_counter,customer_client,coworker_boss,farewell_last_time,elegiac,other,no,no,yes,yes,12,Mama Rosa;Vanessa,Stylist gets a last haircut from her mentor before opening her salon
+081,The Three-Peso Coin,transit,family_member,family,dispute_conflict,warm,narrator_decides,yes,yes,no,yes,11,Mateo;Maestra Dolores;Roberto,Taxi father reassures his son about their secret savings jar after a fight
+082,The Interview,office_bureaucracy,customer_client,coworker_boss,other,dry,other,yes,yes,yes,no,20,Magda;Rosario;Tonio;Mrs. Liwag,Widowed translator passes a typing test and is hired by a younger manager
+083,The Barber's Chair,retail_counter,customer_client,family,service_transaction,warm,other,yes,no,yes,no,12,Kerem;Ferhat;Selin,Father takes his six-year-old to the family barber before school starts
+084,Twenty-Seven Satay,retail_counter,service_provider,client_customer,service_transaction,warm,other,yes,yes,yes,no,10,Somchai;Tao;Mei,Satay vendor faces new permits while her devoted regular asks if she stays
+085,The Results,medical_care,family_member,family,medical_event,elegiac,other,no,no,no,no,13,Seu Tiago;Dr. Carvalho;Elena;Dona Rita;Carla,Nurse hears her mother's scan results and is handed a family recipe
+086,The Recipe Card,home_domestic,family_member,family,dispute_conflict,elegiac,other,no,no,no,no,10,Paulo;Maria;Tia Teresa,Siblings argue over selling the family apartment days after the funeral
+087,The Falling Hair,retail_counter,customer_client,family,service_transaction,elegiac,other,yes,no,yes,no,7,Seu Toninho;Marcus;Gui,Father watches his son's first haircut before school begins on Monday
+088,The Officer's Hands,transit,family_member,family,other,bleak,other,yes,yes,no,no,22,Marcelo;Lucia;Helena,Father collects his daughter from the precinct after a graffiti arrest
+089,The Hem,workshop_trade,service_provider,client_customer,wedding_celebration,warm,other,no,no,yes,no,20,Teresa;João;Margarida,Seamstress finishes a bride's hem and tells her assistant to leave
+090,Chai at Eleven,office_bureaucracy,customer_client,coworker_boss,other,warm,other,yes,yes,yes,no,12,Priya;Aarya;Rajesh,New mother returns to her old office and is hired back
+091,The Waiting Room,medical_care,customer_client,coworker_boss,other,dry,other,yes,yes,yes,no,15,Rosa;Dr. Fernández,Former caregiver interviews for a part-time clinic job at forty-eight
+092,The Tugboat,school_education,family_member,family,other,warm,narrator_decides,yes,yes,no,yes,13,Ajay;Vikram;Anya;Leela,Busy father finally looks at his daughter's drawing at the gate
+093,The Morning Jok,retail_counter,customer_client,client_customer,routine_break,elegiac,other,no,yes,yes,no,19,Mala;Khanh;Niran;Khun Om;Yim;Dr. Somchai,Delivery rider hears news of his ex over a free bowl
+094,Aunt Dorcas's Sorrel,home_domestic,family_member,family,death_grief,elegiac,open_question,no,yes,no,no,16,Dorcas;Ruby;May,Returning emigrant is outsider in the kitchen making sorrel for the wake
+095,The Portion,medical_care,family_member,family,other,elegiac,returns_to_routine,yes,yes,yes,yes,15,Simran;Srinath;Deepti;Priya,Son collects his widowed father from the day center every Thursday
+096,The Last Stitch,workshop_trade,coworker_apprentice,coworker_boss,other,warm,other,yes,yes,no,no,15,Manuela;Artur,Failed model returns home and takes up her mother's tailoring trade
+097,The Dorade Vendor's Opinion,retail_counter,customer_client,client_customer,death_grief,elegiac,other,yes,yes,yes,yes,9,Hasan;Merve;Deniz,Son sells his mother's flat; her neighbor cooks her fish exactly right
+098,The Last Route,street_public,service_provider,client_customer,farewell_last_time,elegiac,someone_departs,yes,yes,yes,no,5,Dona Amélia;Carlos;Ferreira,Postman walks his eighteen-year route for the last time
+099,The Same Weight,medical_care,customer_client,client_customer,medical_event,dry,returns_to_routine,yes,no,yes,no,6,Dr. Alvarez;Maria;Tommy;Sergio,Accountant receives a cancer diagnosis and goes home to frozen empanadas
+100,The Rice He Left Behind,school_education,family_member,family,other,elegiac,other,no,no,no,no,9,Diego;Ms. Amal;Dao,Guatemalan mother watches her son adapt to school in Thailand

@@ -1,0 +1,101 @@
+id,title,setting,narrator,engine,secret_theme
+001,The Interchange,transit,regular,ritual+stranger-vanishes,absence/waiting
+002,The Same Seat,transit,regular,ritual+object-found,memory
+003,The Crooked Fence,other:street,visitor,return-after-years,memory
+004,The Eleventh Copy,office,post-worker,other:record-vs-truth,memory/integrity
+005,The Maintenance Hour,transit,visitor,ritual+uncanny,identity
+006,The 6:47,transit,regular,ritual+no-show,waiting
+007,The Parallel Route,transit,regular,ritual+stranger-vanishes,absence
+008,The Passenger Window,transit,regular,ritual+object-found,absence
+009,The Attendant,garage,post-worker,ritual+encounter,memory
+010,The Dust on Seven,transit,visitor,return-after-years,memory
+011,The Third Floor,garage,regular,ritual-return,absence
+012,Step Twelve,vertical,post-worker,ritual+object-uncanny,absence
+013,The Adjustment,office,post-worker,ritual+uncanny,control
+014,The Wednesday Escalator,transit,regular,ritual+encounter,routine
+015,The Wait,transit,regular,ritual+stranger-vanishes,waiting
+016,The Catalogue,transit,post-worker,ritual+object,memory
+017,The Platform,transit,post-worker,ritual+stranger-watching,waiting
+018,The Voice Recorder,transit,post-worker,ritual+uncanny,identity
+019,The Unclaimed,transit,post-worker,object-claimed,identity
+020,Night Key,garage,post-worker,ritual+uncanny,memory
+021,Platform Five,transit,post-worker,ritual+stranger-vanishes,waiting
+022,Between Takes,transit,post-worker,other:voice-memo,identity
+023,The Scrambled Order,other:diner,regular,ritual+stranger-vanishes,routine
+024,The Last Train,transit,regular,ritual-return,absence/betrayal
+025,The Appointment,office,regular,ritual+uncanny,routine
+026,Salt,counter,post-worker,ritual+stranger-vanishes+object,absence
+027,The Last Stop,transit,regular,ritual-return,routine
+028,The Routing,office,post-worker,ritual+uncanny,memory
+029,The Third Tuesday,vertical,regular,ritual+encounter,absence
+030,Three Minutes Slow,transit,post-worker,ritual+encounter+object,time
+031,The Waiting Room,transit,post-worker,ritual+encounter,waiting
+032,The Thermos,transit,regular,ritual+stranger-watching,waiting
+033,The Restorer,other:street,post-worker,encounter,memory
+034,Level 3,garage,regular,ritual-return,waiting
+035,The Night Shift,nightpost,post-worker,ritual+stranger-vanishes+object,absence
+036,The 7:45 Variation,transit,regular,ritual+object-found,absence
+037,The Coat Check Girl,counter,post-worker,other:identity,identity
+038,The Same Button,vertical,regular,ritual-return,identity
+039,The Woman at Platform Seven,transit,regular,ritual+no-show,waiting
+040,The 4:47,transit,post-worker,ritual+uncanny,absence
+041,The 7:14,transit,regular,ritual-return,routine
+042,Between Sets,other:gym,regular,ritual+uncanny,memory
+043,The Stairwell,vertical,post-worker,ritual+object,absence
+044,The Numbering,counter,post-worker,ritual+encounter,control
+045,The Increment,other:apartment,other,ritual-return,distance
+046,The Color of Forgetting,vertical,post-worker,ritual+object-found,memory
+047,The 6:47,transit,regular,ritual+object-found,routine
+048,The Claim Ticket,transit,post-worker,object-unclaimed,absence
+049,The Waiting Room at Eleven,office,regular,ritual+stranger-vanishes,routine
+050,The Coffee Tower,other:street,regular,ritual+stranger-vanishes+object,distance
+051,The Train Station at Noon,transit,regular,ritual-return,absence
+052,The Waiting Spot,transit,regular,ritual+uncanny,memory
+053,The Last Commute,transit,post-worker,ritual+stranger-vanishes+object,absence
+054,Night Shift,nightpost,post-worker,ritual+stranger-vanishes+object,absence
+055,The Favor,other:airport,other,errand-complicity,betrayal/identity
+056,Didn't Know Me,transit,post-worker,ritual+stranger-vanishes,distance
+057,The Brightness,transit,post-worker,ritual+encounter,waiting
+058,The 5:47 Train,transit,regular,ritual+stranger-vanishes+object,routine
+059,The Deli Shift,counter,post-worker,ritual+stranger-vanishes,absence
+060,The Locksmith's Thursday,counter,post-worker,other:threshold,absence
+061,The Ledge,vertical,post-worker,ritual+object,absence
+062,The 7:04 Platform,transit,regular,ritual-return,absence
+063,The Night Shift,garage,post-worker,ritual+encounter,distance
+064,The Bench by Platform Seven,transit,regular,ritual+encounter,waiting
+065,The Fourth Level,garage,regular,ritual-return,routine
+066,The Parking Structure,garage,regular,ritual+object,routine
+067,The Upstairs Tenant,garage,visitor,reunion-estrangement,distance
+068,The Stop Before Mine,transit,regular,encounter,distance
+069,The Wrong Lock,counter,post-worker,other:wrong-key,betrayal
+070,The Attendant,garage,post-worker,ritual+object,absence
+071,The Late Shift,transit,post-worker,object+coworker,distance
+072,The Thursday Route,transit,regular,encounter,indifference
+073,The Passenger,transit,regular,ritual+uncanny,presence/absence
+074,The Turnstile,transit,regular,ritual+encounter-ex,betrayal
+075,The Escalator at Noon,transit,regular,ritual+object,routine
+076,The Garage Level,garage,regular,reunion-ex,distance
+077,The Platform,transit,regular,ritual+stranger-watching,waiting
+078,The Third Window,counter,post-worker,ritual+stranger-vanishes,waiting
+079,The Last Train Platform,transit,regular,encounter,routine
+080,The 3:47,transit,visitor,other:grief,absence
+081,The Warehouse Run,other:warehouse,visitor,reunion,memory
+082,The Spare Key,other:apartment,visitor,reunion+object,distance
+083,The Window Between,transit,post-worker,ritual+stranger-vanishes,distance
+084,The Night Desk,nightpost,post-worker,ritual+encounter,routine
+085,Mercer and 2:47,nightpost,post-worker,ritual+stranger-vanishes+object,absence
+086,Night Deposit,nightpost,post-worker,ritual+uncanny,control
+087,The Platform,transit,regular,ritual+stranger-watching,absence
+088,The Frequency,nightpost,post-worker,ritual+uncanny,presence/absence
+089,The Water Station,counter,regular,ritual+stranger-vanishes,absence
+090,The Waiting Line,office,regular,ritual+uncanny,order/entropy
+091,The Waiting Room Echo,office,post-worker,ritual+uncanny,identity
+092,The Screen Room,transit,post-worker,ritual+stranger-watching,identity
+093,The Shelf,nightpost,post-worker,ritual+object,absence
+094,The Ramp,garage,post-worker,ritual+stranger-watching,waiting
+095,The Repair,counter,regular,ritual-return,care
+096,The Returned Book,counter,post-worker,ritual+stranger+note,routine
+097,The Rider,transit,regular,ritual+object-found,absence
+098,The Waiting Room,transit,regular,ritual+uncanny,memory
+099,The Third Rail,transit,post-worker,encounter-coworker+object,distance
+100,The Morning After,transit,regular,ritual-return,routine
