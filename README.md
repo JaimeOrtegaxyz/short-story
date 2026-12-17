@@ -1,6 +1,6 @@
 # Short Story
 
-A Claude skill that writes literary short fiction — under 4,000 characters, first person, set in a contemporary city that is never named.
+A Claude skill that writes literary short fiction — under 4,000 characters, first person, set in a city that is never named.
 
 ![/short-story running in Claude Code — a complete story, "Bottle Green", in a single run](short-story-screenshot.png)
 
@@ -17,7 +17,8 @@ Every story is constructed on those two planes:
 - **Visible story** — a self-contained moment in an unnamed city: something happens, something changes, something stays latent.
 - **Secret story** — a thematic undercurrent that is never named. It rides a subtle vehicle (an object, a habit, a light, a delay) and gets encoded through gestures, omissions, micro-repetitions, and one small crack in the logic.
 
-- **Casting first** — before the mood, the story settles the occasion and whom it is happening to, the part of the world the unnamed city sits in, a corner of the city from a different sphere of life than the occasion, the other people and what they want, ages and names, the time, and the tone. The narrator is the person the day is happening to, told from inside the event.
+- **The draw** — left to choose, a model keeps choosing the same few places and people. So a small script, `draw.py`, picks five things at random before the model sees anything: the country, the time (half the stories are set in the present, a quarter in the past, a quarter in the future), the people's place in society, the narrator's age, and what is at stake. The model only sees the result, never the lists.
+- **Casting** — from the draw, the story settles the occasion and whom it is happening to, the place, the other people and what they want, the names, the hour, and the tone. The narrator is the person the day is happening to, told from inside the event.
 
 No twist ending — that's the classic Poe mode. These stories close in the modern register: apparent resolution, plus a residue — a final detail that reorders the meaning if you look at it twice.
 
@@ -29,7 +30,7 @@ Copy the folder into your skills directory:
 git clone https://github.com/JaimeOrtegaxyz/short-story.git ~/.claude/skills/short-story
 ```
 
-Or into `.claude/skills/short-story/` inside a project to scope it there.
+Or into `.claude/skills/short-story/` inside a project to scope it there. It needs `python3`.
 
 ## Use
 
@@ -37,3 +38,4 @@ Invoke `/short-story` or just ask for a short story. One story per run, ≤4,000
 
 - `SKILL.md` — the contract (length, voice, output)
 - `PROMPT.md` — the full construction rules for both planes
+- `draw.py` — the random draw; edit its lists or odds to change what can come up
